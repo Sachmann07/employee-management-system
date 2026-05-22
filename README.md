@@ -1,8 +1,27 @@
-# React + Vite
+# Employee Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A customized Employee Management System (EMS) web application designed to streamline employee record management, administrative workflows, and organizational operations.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Employee record management
+- Add, update, delete employee details (CRUD)
+- Department and role management
+- Authentication / login system
+- Responsive admin dashboard
+- Data organization and workflow management
+- Modern user-friendly interface
+
+## Tech Stack
+
+- Frontend: React.js / HTML / CSS / JavaScript
+- Backend: Node.js / Express.js
+- Database: MongoDB
+- Other Tools: Git, GitHub
+
+## Installation
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/Sachmann07/employee-management-system.git
